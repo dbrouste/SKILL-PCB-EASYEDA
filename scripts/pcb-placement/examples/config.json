@@ -1,0 +1,1 @@
+{"schema":"placement-config-v1","board_bounds_mil":[0,0,400,300],"keepouts_mil":[],"movable_refs":["C1","C2"],"component_gap_mm":0.2,"edge_clearance_mm":0.3,"net_weights":{"VCC_OP":1,"AGND":1},"allow_routed_preview":false}

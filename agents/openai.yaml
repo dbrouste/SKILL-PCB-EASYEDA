@@ -1,0 +1,14 @@
+interface:
+  display_name: Placement et routage PCB EasyEDA
+  short_description: Placement, routage et contrôle PCB EasyEDA Pro
+  default_prompt: Utilise $easyeda-pcb pour placer et router ma carte à partir du
+    schéma.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

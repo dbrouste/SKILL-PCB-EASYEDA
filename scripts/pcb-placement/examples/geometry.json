@@ -1,0 +1,10 @@
+{
+  "schema":"easyeda-placement-v1","units":"mil","coordinate_frame":"native_y_up",
+  "comps":[
+    {"id":"u1","d":"U1","l":1,"x":100,"y":30,"r":0,"locked":true,"bbox":[78,18,122,42],"pads":[{"n":"1","net":"VCC_OP","x":100,"y":40,"l":1}]},
+    {"id":"c1","d":"C1","l":1,"x":100,"y":120,"r":0,"locked":false,"bbox":[65,104,135,136],"pads":[{"n":"1","net":"VCC_OP","x":76,"y":120,"l":1},{"n":"2","net":"AGND","x":124,"y":120,"l":1}]},
+    {"id":"c2","d":"C2","l":1,"x":220,"y":120,"r":0,"locked":false,"bbox":[185,104,255,136],"pads":[{"n":"1","net":"VCC_OP","x":196,"y":120,"l":1},{"n":"2","net":"AGND","x":244,"y":120,"l":1}]}
+  ],
+  "tracks":[],"arcs":[],"pours":[],
+  "vias":[{"id":"v1","net":"AGND","x":100,"y":180,"dia":24,"hole":12},{"id":"v2","net":"AGND","x":220,"y":180,"dia":24,"hole":12}]
+}
